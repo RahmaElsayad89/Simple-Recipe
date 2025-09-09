@@ -1,0 +1,108 @@
+/* Reset & variables */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-pink: #d87093;
+  --dark-red: #832929;
+  --gray: #9b9a9a;
+  --bg-color: #ffe4c4;
+  --card-bg: #fff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.container {
+  max-width: 600px;
+  width: 90%;
+  margin: 0 auto;
+  background: var(--card-bg);
+  padding: 20px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-image {
+  width: 100%;
+  border-radius: 10px;
+  padding-bottom: 15px;
+}
+
+.card-title {
+  font-family: serif;
+  font-size: 30px;
+  color: var(--dark-red);
+}
+
+.recipe-description {
+  font-size: 14px;
+  color: var(--gray);
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.preparation-time {
+  background-color: #ffabb927;
+  margin: 15px 0;
+  padding: 15px 25px;
+  border-radius: 5px;
+}
+
+.recipe-title {
+  color: var(--main-pink);
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.preparation-list {
+  padding-left: 25px;
+}
+
+.prepration-list li::marker {
+  color: var(--main-pink);
+  font-size: 18px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+li::marker {
+  color: #a52a2a;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: var(--gray);
+  margin: 25px 0;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+table tr:last-child td {
+  border-bottom: none;
+}
+
+.table-data {
+  color: var(--dark-red);
+  font-weight: bold;
+}
